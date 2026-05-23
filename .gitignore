@@ -1,0 +1,5 @@
+.env
+vendor/
+people/db_sync.properties
+people/db_sync.log
+people/db_migrate.properties

@@ -1,0 +1,16 @@
+; Copy this file as member_sync_cron.properties and update values.
+
+[source]
+source.host=193.203.184.149
+source.port=3306
+source.user=u482963442_eAXtz
+source.pass=iNeSEKNh97
+source.name=u482963442_F6Sjv
+
+[target]
+target.host=193.203.184.149
+target.port=3306
+target.user=u482963442_events_db_mgr
+target.pass=@Chennai2026
+target.name=u482963442_events_mgmt
+

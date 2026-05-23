@@ -1,0 +1,20 @@
+[07-Dec-2025 16:34:12 UTC] PHP Warning:  require(..\functions\dbconfig.php): failed to open stream: No such file or directory in /home/acsindia/public_html/people/slideshow.php on line 2
+[07-Dec-2025 16:34:12 UTC] PHP Warning:  require(..\functions\dbconfig.php): failed to open stream: No such file or directory in /home/acsindia/public_html/people/slideshow.php on line 2
+[07-Dec-2025 16:34:12 UTC] PHP Fatal error:  require(): Failed opening required '..\functions\dbconfig.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/acsindia/public_html/people/slideshow.php on line 2
+[07-Dec-2025 16:35:35 UTC] PHP Warning:  require(.\functions\dbconfig.php): failed to open stream: No such file or directory in /home/acsindia/public_html/people/slideshow.php on line 2
+[07-Dec-2025 16:35:35 UTC] PHP Warning:  require(.\functions\dbconfig.php): failed to open stream: No such file or directory in /home/acsindia/public_html/people/slideshow.php on line 2
+[07-Dec-2025 16:35:35 UTC] PHP Fatal error:  require(): Failed opening required '.\functions\dbconfig.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/acsindia/public_html/people/slideshow.php on line 2
+[07-Dec-2025 16:36:03 UTC] PHP Warning:  require(..\functions\dbconfig.php): failed to open stream: No such file or directory in /home/acsindia/public_html/people/slideshow.php on line 2
+[07-Dec-2025 16:36:03 UTC] PHP Warning:  require(..\functions\dbconfig.php): failed to open stream: No such file or directory in /home/acsindia/public_html/people/slideshow.php on line 2
+[07-Dec-2025 16:36:03 UTC] PHP Fatal error:  require(): Failed opening required '..\functions\dbconfig.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/acsindia/public_html/people/slideshow.php on line 2
+[07-Dec-2025 16:38:02 UTC] PHP Warning:  require(..\functions\dbconfig.php): failed to open stream: No such file or directory in /home/acsindia/public_html/people/slideshow.php on line 2
+[07-Dec-2025 16:38:02 UTC] PHP Warning:  require(..\functions\dbconfig.php): failed to open stream: No such file or directory in /home/acsindia/public_html/people/slideshow.php on line 2
+[07-Dec-2025 16:38:02 UTC] PHP Fatal error:  require(): Failed opening required '..\functions\dbconfig.php' (include_path='.:/opt/cpanel/ea-php74/root/usr/share/pear') in /home/acsindia/public_html/people/slideshow.php on line 2
+[07-Dec-2025 16:40:06 UTC] PHP Fatal error:  Uncaught Error: Call to a member function prepare() on null in /home/acsindia/public_html/people/slideshow.php:11
+Stack trace:
+#0 {main}
+  thrown in /home/acsindia/public_html/people/slideshow.php on line 11
+[07-Dec-2025 16:42:34 UTC] PHP Fatal error:  Uncaught Error: Call to a member function execute() on bool in /home/acsindia/public_html/people/slideshow.php:12
+Stack trace:
+#0 {main}
+  thrown in /home/acsindia/public_html/people/slideshow.php on line 12
